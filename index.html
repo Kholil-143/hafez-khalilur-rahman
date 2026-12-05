@@ -105,7 +105,7 @@
         color:var(--indigo-text);font-weight:700;font-size:.9rem;padding:6px 14px;border-radius:999px;box-shadow:var(--shadow-sm);
       }
       .hero-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber-bright)}
-      .hero h1{font-size:clamp(2.5rem,6vw,4.1rem);line-height:1.22;margin:20px 0 4px;font-weight:800;color:var(--ink)}
+      .hero h1{font-size:clamp(1.75rem,6vw,4.1rem);line-height:1.22;margin:20px 0 4px;font-weight:800;color:var(--ink);white-space:nowrap}
       .hero .en-name{font-size:clamp(.92rem,2.4vw,1.08rem);letter-spacing:.24em;text-transform:uppercase;color:var(--amber);font-weight:700;margin:0 0 18px}
       .hero .lede{font-size:clamp(1.04rem,2.5vw,1.22rem);line-height:1.85;color:var(--muted);max-width:34em;margin:0 0 28px}
       .hero .lede b{color:var(--ink)}
@@ -125,8 +125,8 @@
       .photo-side{position:relative}
       .photo-frame{position:relative;margin:14px 0 26px}
       .photo-frame img{
-        position:relative;width:100%;height:auto;
-        border-radius:30px;border:6px solid var(--surface);box-shadow:var(--shadow);background:var(--tint);
+        position:relative;width:100%;height:auto;aspect-ratio:1289/1221;object-fit:cover;object-position:center;
+        border-radius:30px;border:6px solid var(--surface);box-shadow:var(--shadow);background:var(--tint);display:block;
       }
       .photo-badge{
         position:absolute;left:-8px;bottom:34px;background:var(--surface);border:1px solid var(--line);
